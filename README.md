@@ -20,7 +20,7 @@ A double-entry ledger console: balances, charges, partial refunds and signed web
 ## Run it locally
 
 ```bash
-git clone <this repo>
+git clone https://github.com/KarimAbdelnasser/ledger.git
 cd ledger
 python3 -m http.server 8080     # or any static server
 # open http://localhost:8080
